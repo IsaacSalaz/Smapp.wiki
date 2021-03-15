@@ -1,1 +1,3 @@
-# Welcome to the Smapp wiki!
+# Project Documentation for the Smapp App
+
+[Functional Requirements Document](https://github.com/IsaacSalaz/Smapp/wiki/Functional-Requirements-Document)
