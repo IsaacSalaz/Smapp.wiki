@@ -14,4 +14,5 @@
 |10| Users should be able to view a post submitted by themselves or others | High| none|
 |11|User should be able to like a post when viewing it| High | includes 12 |
 |12|User should be able to share a post when viewing it| High | includes 12 |
-
+|13|User should be able to delete their account| High | none |
+|14|User should be able to edit their personal information for their account| High | none |
